@@ -1,0 +1,19 @@
+{
+  "sources": [
+    "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+    "https://www.nasa.gov/history/apollo-11-mission-overview/"
+  ],
+  "passages": 47,
+  "failed_passages": 0,
+  "generated": 141,
+  "accepted": 104,
+  "rejected_by": {
+    "judge_unsupported": 24,
+    "not_standalone": 10,
+    "evidence_not_found": 2,
+    "duplicate": 1
+  },
+  "model": "qwen2.5:3b",
+  "train": 92,
+  "val": 12
+}

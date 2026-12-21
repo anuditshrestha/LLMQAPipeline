@@ -1,0 +1,210 @@
+{
+  "passages_searched": 77,
+  "questions": 104,
+  "unmatched": [],
+  "overall": {
+    "recall@1": {
+      "hits": 55,
+      "n": 104,
+      "rate": 0.529,
+      "ci95": [
+        0.434,
+        0.622
+      ]
+    },
+    "recall@3": {
+      "hits": 72,
+      "n": 104,
+      "rate": 0.692,
+      "ci95": [
+        0.598,
+        0.773
+      ]
+    },
+    "recall@5": {
+      "hits": 83,
+      "n": 104,
+      "rate": 0.798,
+      "ci95": [
+        0.711,
+        0.864
+      ]
+    },
+    "mrr@1": 0.529,
+    "mrr@3": 0.607,
+    "mrr@5": 0.631
+  },
+  "by_document": {
+    "NIST.AI.100-1": {
+      "recall@1": {
+        "hits": 47,
+        "n": 89,
+        "rate": 0.528,
+        "ci95": [
+          0.425,
+          0.628
+        ]
+      },
+      "recall@3": {
+        "hits": 62,
+        "n": 89,
+        "rate": 0.697,
+        "ci95": [
+          0.595,
+          0.782
+        ]
+      },
+      "recall@5": {
+        "hits": 70,
+        "n": 89,
+        "rate": 0.787,
+        "ci95": [
+          0.69,
+          0.859
+        ]
+      },
+      "mrr@1": 0.528,
+      "mrr@3": 0.609,
+      "mrr@5": 0.63
+    },
+    "apollo-11-mission-overview": {
+      "recall@1": {
+        "hits": 8,
+        "n": 15,
+        "rate": 0.533,
+        "ci95": [
+          0.301,
+          0.752
+        ]
+      },
+      "recall@3": {
+        "hits": 10,
+        "n": 15,
+        "rate": 0.667,
+        "ci95": [
+          0.417,
+          0.848
+        ]
+      },
+      "recall@5": {
+        "hits": 13,
+        "n": 15,
+        "rate": 0.867,
+        "ci95": [
+          0.621,
+          0.963
+        ]
+      },
+      "mrr@1": 0.533,
+      "mrr@3": 0.6,
+      "mrr@5": 0.64
+    }
+  },
+  "misses": [
+    {
+      "question": "What is one characteristic of AI systems that makes them challenging to understand?",
+      "source": "NIST.AI.100-1",
+      "quote": "AI systems may be trained on data that can change over time, sometimes significantly and unexpectedly, affecting system functionality and trustworthiness in ways that are hard to understand."
+    },
+    {
+      "question": "What is the purpose of the AI RMF as directed by the National Artificial Intelligence Initiative Act of 2020?",
+      "source": "NIST.AI.100-1",
+      "quote": "As directed by the National Artificial Intelligence Initiative Act of 2020 (P.L. 116-283), the goal of the AI RMF is to offer a resource to the organizations designing, developing, deploying, or using AI systems to help manage the many risks of AI and promote trustworthy and responsible development and use of AI systems."
+    },
+    {
+      "question": "Which function applies to all stages of organizations’ AI risk management processes and procedures?",
+      "source": "NIST.AI.100-1",
+      "quote": "Part 2 comprises the “Core” of the Framework. It describes four specific functions to help organizations address the risks of AI systems in practice. These functions – GOVERN, MAP, MEASURE, and MANAGE – are broken down further into categories and subcategories."
+    },
+    {
+      "question": "How does the AI RMF address risks?",
+      "source": "NIST.AI.100-1",
+      "quote": "The AI RMF is designed to address new risks as they emerge."
+    },
+    {
+      "question": "What should all parties manage in AI systems?",
+      "source": "NIST.AI.100-1",
+      "quote": "All parties and AI actors should manage risk in the AI systems they develop, deploy, or use as standalone or integrated components."
+    },
+    {
+      "question": "What can help AI actors understand potential impacts or harms?",
+      "source": "NIST.AI.100-1",
+      "quote": "AI system impact assessment approaches can help AI actors understand potential impacts or harms within specific contexts."
+    },
+    {
+      "question": "What is necessary for effective risk management?",
+      "source": "NIST.AI.100-1",
+      "quote": "Organizations need to establish and maintain the appropriate accountability mechanisms, roles and responsibilities, culture, and incentive structures for risk management to be effective."
+    },
+    {
+      "question": "What is required for effective risk management?",
+      "source": "NIST.AI.100-1",
+      "quote": "Effective risk management is realized through organizational commitment at senior levels and may require cultural change within an organization or industry."
+    },
+    {
+      "question": "What are some undesirable characteristics of an AI system?",
+      "source": "NIST.AI.100-1",
+      "quote": "Highly secure but unfair systems, accurate but opaque and uninterpretable systems, and inaccurate but secure, privacy-enhanced, and transparent systems are all undesirable."
+    },
+    {
+      "question": "Who should be notified when a potential or actual adverse outcome caused by an AI system is detected?",
+      "source": "NIST.AI.100-1",
+      "quote": "Transparency should consider human-AI interaction: for example, how a human operator or user is notified when a potential or actual adverse outcome caused by an AI system is detected."
+    },
+    {
+      "question": "What does the AI RMF aim to improve for organizations?",
+      "source": "NIST.AI.100-1",
+      "quote": "Organizations and other users of the Framework are encouraged to periodically evaluate whether the AI RMF has improved their ability to manage AI risks, including but not limited to their policies, processes, practices, implementation plans, indicators, measurements, and expected outcomes."
+    },
+    {
+      "question": "What does documentation help with in AI system teams?",
+      "source": "NIST.AI.100-1",
+      "quote": "Documentation can enhance transparency, improve human review processes, and bolster accountability in AI system teams."
+    },
+    {
+      "question": "Who is responsible for decisions about risks associated with AI system development and deployment?",
+      "source": "NIST.AI.100-1",
+      "quote": "GOVERN 2.3: Executive leadership of the organization takes responsibility for decisions about risks associated with AI system development and deployment."
+    },
+    {
+      "question": "What is required for decision-making related to mapping, measuring, and managing AI risks?",
+      "source": "NIST.AI.100-1",
+      "quote": "GOVERN 3.1: Decision-making related to mapping, measuring, and managing AI risks throughout the lifecycle is informed by a diverse team (e.g., diversity of demographics, disciplines, experience, expertise, and backgrounds)."
+    },
+    {
+      "question": "What is the first step in the AI technology process?",
+      "source": "NIST.AI.100-1",
+      "quote": "MAP 1.3: The organization’s mission and relevant goals for AI technology are understood and documented."
+    },
+    {
+      "question": "What must be clearly defined for AI systems to be effective?",
+      "source": "NIST.AI.100-1",
+      "quote": "MAP 1.4: The business value or context of business use has been clearly defined or – in the case of assessing existing AI systems – re-evaluated."
+    },
+    {
+      "question": "What must be considered when making design decisions for AI systems?",
+      "source": "NIST.AI.100-1",
+      "quote": "MAP 1.6: System requirements (e.g., ‘the system shall respect the privacy of its users’) are elicited from and understood by relevant AI actors. Design decisions take socio-technical implications into account to address AI risks."
+    },
+    {
+      "question": "What are the measurable activities for continual improvements in AI system updates?",
+      "source": "NIST.AI.100-1",
+      "quote": "MANAGE 4.2: Measurable activities for continual improvements are integrated into AI system updates and include regular engagement with interested parties, including relevant AI actors."
+    },
+    {
+      "question": "What function can help clarify and define roles and responsibilities?",
+      "source": "NIST.AI.100-1",
+      "quote": "The GOVERN function provides organizations with the opportunity to clarify and define the roles and responsibilities for the humans in the Human-AI team configurations and those who are overseeing the AI system performance."
+    },
+    {
+      "question": "What was the purpose of the second midcourse correction?",
+      "source": "apollo-11-mission-overview",
+      "quote": "On July 18, Armstrong and Aldrin put on their spacesuits and climbed through the docking tunnel from Columbia to Eagle to check out the LM, and to make the second TV transmission. The launch had been so successful that the other three were not needed."
+    },
+    {
+      "question": "When did the ascent stage engine fire?",
+      "source": "apollo-11-mission-overview",
+      "quote": "After a rest period that included seven hours of sleep, the ascent stage engine fired at 124 hours, 22 minutes."
+    }
+  ]
+}

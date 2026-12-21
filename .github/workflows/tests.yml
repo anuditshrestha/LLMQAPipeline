@@ -1,0 +1,22 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -e '.[dev]'
+      # The same setup as the README, so the database tests run instead of being skipped.
+      - run: cp .env.example .env
+      - run: docker compose up -d --wait
+      - run: python -m rag.db
+      # Also downloads the embedding model, which one test needs. Nothing here calls Claude.
+      - run: rag ingest tests/rag
+      - run: rag search "How tall is the lighthouse?"
+      - run: pytest -q -rs

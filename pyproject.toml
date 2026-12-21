@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llmqa"
+version = "0.1.0"
+description = "Turns documents into source-checked question-answer training data with a small local LLM."
+requires-python = ">=3.11"
+dependencies = ["httpx>=0.27", "pydantic>=2.7", "pypdf>=5", "beautifulsoup4>=4.12", "typer>=0.12"]
+
+[project.optional-dependencies]
+rag = ["psycopg[binary]>=3.2", "pgvector>=0.3.6", "numpy>=1.26", "python-dotenv>=1", "tokenizers>=0.20,<1", "fastembed>=0.7", "huggingface_hub>=0.30", "anthropic>=1", "python-docx>=1.1"]
+dev = ["llmqa[rag]", "pytest>=8"]
+
+[project.scripts]
+llmqa = "llmqa.cli:app"
+rag = "rag.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"llmqa.tester" = ["cases.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

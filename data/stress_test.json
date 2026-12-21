@@ -1,0 +1,60 @@
+{
+  "answer_swapped": {
+    "caught_by_rules": {
+      "hits": 7,
+      "n": 30,
+      "rate": 0.233,
+      "ci95": [
+        0.118,
+        0.409
+      ]
+    },
+    "caught_by_judge": {
+      "hits": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+        0.886,
+        1.0
+      ]
+    },
+    "caught_by_either": {
+      "hits": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+        0.886,
+        1.0
+      ]
+    }
+  },
+  "number_changed": {
+    "caught_by_rules": {
+      "hits": 17,
+      "n": 20,
+      "rate": 0.85,
+      "ci95": [
+        0.64,
+        0.948
+      ]
+    },
+    "caught_by_judge": {
+      "hits": 19,
+      "n": 20,
+      "rate": 0.95,
+      "ci95": [
+        0.764,
+        0.991
+      ]
+    },
+    "caught_by_either": {
+      "hits": 20,
+      "n": 20,
+      "rate": 1.0,
+      "ci95": [
+        0.839,
+        1.0
+      ]
+    }
+  }
+}

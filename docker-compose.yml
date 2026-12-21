@@ -1,0 +1,38 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.1-pg17
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?copy .env.example to .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?copy .env.example to .env}
+      POSTGRES_DB: ${POSTGRES_DB:?copy .env.example to .env}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5434}:5432"   # reachable from this machine only
+    volumes:
+      - rag_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  # For the server: docker compose run --rm app ask "..."
+  # Not started by "docker compose up", because it runs one command and exits.
+  app:
+    build: .
+    profiles: ["app"]
+    env_file: .env
+    environment:
+      POSTGRES_HOST: db      # inside Docker, the database has its own address
+      POSTGRES_PORT: 5432
+    volumes:
+      - ./documents:/app/documents:ro
+      - ./data:/app/data
+      - rag_models:/app/.cache
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  rag_pgdata:
+  rag_models:
